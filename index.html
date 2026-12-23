@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samira Islam Portfolio</title>
+<meta name="claude:search" content="One-page personal portfolio of Samira Islam, a BBA student at United International University. It shows her background, skills, work, education and contact links in an editorial layout with a portrait.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* teal and mustard from the portrait; photo-first hero, side headings */
+:root{--bg:#eef5f3;--card:#fff;--ink:#102c2e;--mute:#47605f;--plum:#0f5c60;--teal:#8a4b0f;--line:#cbdedb;--sun:#f0c441}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0c2123;--card:#133033;--ink:#e8f3f1;--mute:#a9c3c0;--plum:#8ad5d1;--teal:#f0c441;--line:#27494c;--sun:#f0c441}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c2123;--card:#133033;--ink:#e8f3f1;--mute:#a9c3c0;--plum:#8ad5d1;--teal:#f0c441;--line:#27494c;--sun:#f0c441}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 'Nunito Sans',system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--teal)}a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-top:18px;padding-bottom:18px}
+nav a{text-decoration:none;color:var(--ink);font-size:15px}nav div{display:flex;flex-wrap:wrap;gap:16px}
+section{border-top:1px solid var(--line);padding:48px 0;display:grid;grid-template-columns:200px 1fr;gap:12px 32px}@media(max-width:700px){section{grid-template-columns:1fr}}section>div>p:first-child{margin-top:0}
+h2{font-size:28px}h2::after{content:"";display:block;width:44px;height:6px;border-radius:3px;background:var(--sun);margin-top:10px}
+.k{color:var(--teal);font-weight:600;font-size:14px;margin:0 0 6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="wrap"><a href="#top"><b>Samira Islam</b></a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<main class="wrap" id="top">
+<style>
+.hero{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center;padding:24px 0 48px}
+h1{font-size:clamp(38px,6vw,60px);margin-bottom:16px}
+.hero img{order:-1;width:100%;border-radius:24px;box-shadow:14px 14px 0 var(--sun);display:block;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.btn{display:inline-block;padding:11px 22px;border-radius:99px;border:1.5px solid var(--plum);text-decoration:none;color:var(--plum);font-weight:600;margin:8px 8px 0 0}
+.btn.main{background:var(--plum);color:var(--bg)}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+</style>
+<header class="hero">
+<div>
+<p class="k">BBA Student · United International University</p>
+<h1>Hi, I'm Samira Islam</h1>
+<p>I like solving problems and making things. I have worked with Excel, emails, survey data and social media.</p>
+<a class="btn main" href="#work">What I have done</a><a class="btn" href="mailto:25samiraislam@gmail.com">Say hello</a>
+</div>
+<img src="samira.jpg" alt="Portrait of Samira Islam">
+</header>
+
+<section id="about">
+<h2>About me</h2>
+<div>
+<p>I'm in my fourth year of BBA. My remote and freelance work has included managing spreadsheets and client emails, collecting survey data and creating social media content. I pick up new things quickly and I care about the details.</p>
+<p>When I have free time, I vibe code. It lets me turn an idea into something I can use.</p>
+</div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{font-size:21px;margin-bottom:8px}.card p{margin:0;color:var(--mute)}
+</style>
+<section id="skills">
+<h2>My skills</h2>
+<div>
+<div class="grid">
+<div class="card"><h3>Data and tools</h3><p>Microsoft Excel, SQL, Tableau, survey data collection</p></div>
+<div class="card"><h3>Digital work</h3><p>Email management, social media, content writing</p></div>
+<div class="card"><h3>People and process</h3><p>Communication, problem solving, teamwork, time management, adaptability</p></div>
+<div class="card"><h3>Languages</h3><p>Bangla, English, Hindi</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#work ul{padding-left:20px;margin:0 0 24px}#work li{margin-bottom:8px}#work h3{font-size:23px}
+</style>
+<section id="work">
+<h2>My experience</h2>
+<div>
+<h3>Remote and freelance work</h3>
+<p class="k">2021 – 2025</p>
+<ul>
+<li>Planned content and promotions for a Facebook page.</li>
+<li>Handled client emails and follow-ups on time.</li>
+<li>Collected and analysed survey data to support marketing decisions.</li>
+<li>Used Excel to organise data, inventory and finances for small businesses.</li>
+</ul>
+</div>
+</section>
+
+<section id="projects">
+<h2>My project</h2>
+<div>
+<div class="card"><h3>Local Station</h3><p>An installable web app with a login screen that brings eight mini apps into one place, including CareerOS, AppForge AI, Brain Rot Tutor and the game Ember Skies. I built it myself through vibe coding, with help from AI (Claude).</p><p style="margin-top:12px"><a href="https://github.com/meowSAM666/local-station">View the code on GitHub</a></p></div>
+</div>
+</section>
+
+<section id="education">
+<h2>My studies</h2>
+<div>
+<div class="grid">
+<div class="card"><h3>BBA, fourth year</h3><p>United International University, Dhaka</p></div>
+<div class="card"><h3>HSC and SSC, Science</h3><p>Viqarunnisa Noon School and College, Dhaka</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Reach me</h2>
+<div>
+<p>Looking for someone for marketing, admin or data work? I'd love to hear from you.</p>
+<p><a href="mailto:25samiraislam@gmail.com">25samiraislam@gmail.com</a><br><a href="https://www.linkedin.com/in/samiraislam-6a8041272">LinkedIn profile</a></p>
+</div>
+</section>
+</main>
+</body>
+</html>
